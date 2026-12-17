@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sppjm/page-sidebar",
+	"title": "Page Sidebar",
+	"category": "widgets",
+	"icon": "align-pull-right",
+	"description": "Shows the sidebar blocks set on each page with Easy Sidebars per Page. Add it to a template once and every page shows its own sidebar.",
+	"keywords": [ "sidebar", "widgets", "easy sidebars" ],
+	"textdomain": "axiomsoftware-easy-sidebars-per-page",
+	"attributes": {
+		"side": {
+			"type": "string",
+			"enum": [ "left", "right" ],
+			"default": "right"
+		}
+	},
+	"supports": {
+		"html": false,
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "file:./index.js"
+}
